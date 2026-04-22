@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "test": {
+      "command": "python3",
+      "args": ["/home/user/MCP_Skill_Test/mcp_server.py"],
+      "env": {}
+    }
+  }
+}
