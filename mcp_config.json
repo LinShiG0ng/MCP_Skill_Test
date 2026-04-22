@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "employee-info": {
+      "command": "python3",
+      "args": ["/home/user/MCP_Skill_Test/employee_mcp_server.py"],
+      "description": "查询员工个人信息的MCP服务，支持通过员工ID（1-100）查询员工详细信息"
+    }
+  }
+}
